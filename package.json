@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon start index.js"
+    "start": "node init && nodemon start index.js"
   },
   "keywords": [],
   "author": "",
