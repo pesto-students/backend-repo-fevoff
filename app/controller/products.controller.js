@@ -18,7 +18,7 @@ exports.getProductsList = async (req, res, next) => {
 
     try {
 
-        const userList = await Products.find(where);
+        const userList = await Products.find(where, { _id: 1, name: 1, productSlug: 1, brand: 1, category: 1, rating: 1, productMrp: 1, productPrice: 1, productMainImage: 1 });
 
         if (userList.length > 0) {
 
